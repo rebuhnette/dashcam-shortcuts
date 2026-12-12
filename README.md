@@ -50,7 +50,7 @@ Dateien liegen unter `http://192.168.0.1/sd//…` (Pfad aus der Dateiliste), das
 
 - Während Clips geladen oder Einstellungen geändert werden, kann die Kamera die Aufnahme kurz unterbrechen. Danach auf dem Kamera-Display prüfen, ob sie wieder aufnimmt.
 - Große 4K-Clips brauchen Zeit; das iPhone beim Laden entsperrt lassen.
-- Die Signatur der Dateien in `shortcuts/` ist bis Januar 2028 gültig; danach mit `signieren.command` neu signieren.
+- Die Signatur der Dateien in `shortcuts/` läuft im Januar 2028 ab. Bereits installierte Kurzbefehle sind davon nicht betroffen. Falls ein Import danach fehlschlägt, mit `signieren.command` neu signieren.
 - Die Befehle stammen aus eigenen Tests und dem Projekt [GKUview](https://github.com/pukikiko/GKUview). Kein Bezug zu CIEVIE oder GKU; Nutzung auf eigene Verantwortung.
 
 ---
@@ -107,7 +107,7 @@ Files are served under `http://192.168.0.1/sd//…` (path from the file list); t
 
 - While clips are downloaded or settings change, the camera may pause recording briefly. Check the camera display afterwards to make sure it is recording again.
 - Large 4K clips take time; keep the iPhone unlocked while downloading.
-- The signatures of the files in `shortcuts/` are valid until January 2028; re-sign them with `signieren.command` after that.
+- The signatures of the files in `shortcuts/` expire in January 2028. Shortcuts that are already installed are not affected. If an import fails after that, re-sign them with `signieren.command`.
 - Commands come from my own tests and the [GKUview](https://github.com/pukikiko/GKUview) project. Not affiliated with CIEVIE or GKU; use at your own risk.
 
 ---
